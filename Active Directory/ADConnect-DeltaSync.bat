@@ -1,0 +1,1 @@
+powershell -command "& {Import-Module ADSync; Start-ADSyncSyncCycle -PolicyType Delta;}"
